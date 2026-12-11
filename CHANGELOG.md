@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.6.6](https://github.com/grafana/grafana-cube-datasource/compare/v0.6.5...v0.6.6) (2026-12-11)
+
+
+### Features
+
+* **dev-env:** add the RevOps Territory Navigator demo on PostgreSQL ([#614](https://github.com/grafana/grafana-cube-datasource/issues/614)) ([63f26a2](https://github.com/grafana/grafana-cube-datasource/commit/63f26a283d439724768a7088e7fb042616ef2a63))
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/grafana/grafana-plugin-sdk-go to v0.296.3 ([#590](https://github.com/grafana/grafana-cube-datasource/issues/590)) ([c308461](https://github.com/grafana/grafana-cube-datasource/commit/c3084613b779cb4bbf04c83871b4ca376ee349ea))
+* gRPC deadlock that freezes the plugin connection under load ([#620](https://github.com/grafana/grafana-cube-datasource/issues/620)) ([0d36714](https://github.com/grafana/grafana-cube-datasource/commit/0d36714aa4a5a9ae0e5a9cbdcd957cd544183426))
+* **security/high/:** update dependency brace-expansion to v5.0.12 [security] ([5ae77cb](https://github.com/grafana/grafana-cube-datasource/commit/5ae77cb24ac23cd8307af481ca1f47d006ec5664))
+* **security/high/:** update dependency brace-expansion to v5.0.12 [security] ([dd455f3](https://github.com/grafana/grafana-cube-datasource/commit/dd455f3e45f05bbf2d6b85ff9a910f2b2b6bb611))
+* **security/high/:** update dependency fast-uri to v4.2.3 [security] ([0e2204d](https://github.com/grafana/grafana-cube-datasource/commit/0e2204d9cde928eeb31fb410a0c5503ba55c804a))
+* **security/high/:** update dependency fast-uri to v4.2.3 [security] ([94afc6c](https://github.com/grafana/grafana-cube-datasource/commit/94afc6cf4a69dad4d8f002225e2add2a648ea14f))
+* **security/high/:** update dependency ws to v8.23.0 [security] ([#629](https://github.com/grafana/grafana-cube-datasource/issues/629)) ([bb2bb6d](https://github.com/grafana/grafana-cube-datasource/commit/bb2bb6d2ea0a75f336a375bac09d54d7ca55ac76))
+* **security/medium/:** update dependency glob to v13.0.7 [security] ([#628](https://github.com/grafana/grafana-cube-datasource/issues/628)) ([e7f9482](https://github.com/grafana/grafana-cube-datasource/commit/e7f9482195d97dc31d337ae7db0893da7c5e4c19))
+* **security/medium/:** update dependency js-yaml to v5.4.1 [security] ([#610](https://github.com/grafana/grafana-cube-datasource/issues/610)) ([94e9d68](https://github.com/grafana/grafana-cube-datasource/commit/94e9d68c35b1fcbb9d46734c76647d96e48a325b))
+* **security/medium/:** update dependency qs to v6.16.1 [security] ([49c7ce9](https://github.com/grafana/grafana-cube-datasource/commit/49c7ce9a9a50c3f4c2320babf0c2fcb6b37a2131))
+* **security/medium/:** update dependency qs to v6.16.1 [security] ([c6827b0](https://github.com/grafana/grafana-cube-datasource/commit/c6827b0c34a5d5154e34483a2d67bf9c8ff20a33))
+* **security/unknown/:** update module github.com/klauspost/compress to v1.20.2 [security] ([#623](https://github.com/grafana/grafana-cube-datasource/issues/623)) ([83366e7](https://github.com/grafana/grafana-cube-datasource/commit/83366e72a27c31898dc719b0daad5d42459ce111))
+* **security/unknown/:** update module golang.org/x/net to v0.62.0 [security] ([#612](https://github.com/grafana/grafana-cube-datasource/issues/612)) ([384a8a9](https://github.com/grafana/grafana-cube-datasource/commit/384a8a94882286333444588c419fb94579ec8ba3))
+
 ## [0.6.5](https://github.com/grafana/grafana-cube-datasource/compare/v0.6.4...v0.6.5) (2026-08-21)
 
 
