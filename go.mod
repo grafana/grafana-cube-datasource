@@ -1,6 +1,6 @@
 module github.com/grafana/cube
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/golang-jwt/jwt/v5 v5.3.1
